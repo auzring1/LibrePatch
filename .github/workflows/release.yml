@@ -235,7 +235,7 @@ jobs:
       # ---- provider: azure-artifact-signing (OIDC, no secrets) ----------------------------------------------
       - name: Azure login (OIDC)
         if: ${{ needs.prepare.outputs.dry_run == 'false' && vars.LIBREPATCH_AUTHENTICODE_PROVIDER == 'azure-artifact-signing' }}
-        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         with:
           client-id: ${{ vars.LIBREPATCH_AZURE_CLIENT_ID }}
           tenant-id: ${{ vars.LIBREPATCH_AZURE_TENANT_ID }}
@@ -357,7 +357,7 @@ jobs:
           aws-region: ${{ vars.LIBREPATCH_AWS_REGION }}
       - name: Azure login (OIDC)
         if: ${{ needs.prepare.outputs.dry_run == 'false' && vars.LIBREPATCH_KMS_PROVIDER == 'azure' }}
-        uses: azure/login@a641126d1b8aa4d1fa005f4f92df94a3a4c4c906 # v3.1.0
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3.1.1
         with:
           client-id: ${{ vars.LIBREPATCH_AZURE_CLIENT_ID }}
           tenant-id: ${{ vars.LIBREPATCH_AZURE_TENANT_ID }}
